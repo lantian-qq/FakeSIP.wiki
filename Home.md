@@ -64,33 +64,33 @@ WSL
 
 wsl --update
 命令说明
-Usage: fakesip [options]
+`Usage: fakesip [options]`
 
-接口选项（Interface Options）:
-  -a                 作用于所有网络接口（忽略 -i）
-  -i <interface>     作用于指定的网络接口
+`接口选项（Interface Options）:`
+  `-a                 作用于所有网络接口（忽略 -i）`
+  `-i <interface>     作用于指定的网络接口`
 
-负载选项（Payload Options）:
-  -b <file>          使用二进制文件作为 UDP 负载
-  -u <uri>           使用指定的 SIP URI
+`负载选项（Payload Options）:`
+  `-b <file>          使用二进制文件作为 UDP 负载`
+  `-u <uri>           使用指定的 SIP URI`
 
-通用选项（General Options）:
-  -0                 处理入站数据包
-  -1                 处理出站数据包
-  -4                 处理 IPv4 数据包
-  -6                 处理 IPv6 数据包
-  -d                 以守护进程方式运行
-  -k                 杀掉正在运行的进程
-  -s                 启用静默模式
-  -w <file>          将日志写入 <file>，而不是标准错误输出
+`通用选项（General Options）:`
+  `-0                 处理入站数据包`
+  `-1                 处理出站数据包`
+  `-4                 处理 IPv4 数据包`
+  `-6                 处理 IPv6 数据包`
+  `-d                 以守护进程方式运行`
+  `-k                 杀掉正在运行的进程`
+  `-s                 启用静默模式`
+  `-w <file>          将日志写入 <file>，而不是标准错误输出`
 
-高级选项（Advanced Options）:
-  -f                 跳过防火墙规则
-  -g                 禁用跃点数估算
-  -m <mark>          用于绕过队列的 fwmark
-  -n <number>        Netfilter 队列编号
-  -r <repeat>        重复生成的数据包 <repeat> 次
-  -t <ttl>           生成数据包的 TTL
-  -x <mask>          设置 fwmark 的掩码
-  -y <pct>           将 TTL 动态提升至估算跃点数的 <pct>%
-  -z                 使用 iptables 命令而不是 nft
+`高级选项（Advanced Options）:`
+  `-f                 跳过防火墙规则`
+  `-g                 禁用跃点数估算`
+  `-m <mark>          用于绕过队列的 fwmark`
+  `-n <number>        Netfilter 队列编号`
+  `-r <repeat>        重复生成的数据包 <repeat> 次`
+  `-t <ttl>           生成数据包的 TTL`
+  `-x <mask>          设置 fwmark 的掩码`
+  `-y <pct>           将 TTL 动态提升至估算跃点数的 <pct>%`
+  `-z                 使用 iptables 命令而不是 nft`
